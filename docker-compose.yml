@@ -1,0 +1,13 @@
+
+version: "1"
+services:
+  auction_api:
+    image: skanda-monitor
+    container_name: skanda-monitor
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "6215:6200"
+    volumes:
+      - ./asset:/app/asset
